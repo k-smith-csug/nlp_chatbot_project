@@ -1,0 +1,10 @@
+txt
+
+pandas
+numpy
+scikit-learn
+joblib
+nltk
+spacy
+textblob
+streamlit

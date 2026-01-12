@@ -1,0 +1,57 @@
+intent	answer_id	answer
+returns_refunds	rr_1	To start a return, go to your order history, select the item, choose Return, pick a reason, then follow the drop-off or shipping steps. If you share the order number and item, I can help with the next step.
+returns_refunds	rr_2	You can start a return from your order page. Choose the item, select Return, and follow the instructions. If you tell me what you ordered and when, I can point you to the best option.
+returns_refunds	rr_3	If this is within the return window, open your order details and start a return. If you’re outside the window, tell me the item and date and I’ll suggest what to try next.
+returns_refunds	rr_4	If you already sent the item back, refunds usually post after the return is received and processed. Check the return status first. If you tell me when you sent it back and how you paid, I can help with the most likely next step.
+returns_refunds	rr_5	If you’re waiting on a refund, it may still be processing or pending with your bank. If the return shows “received” but there’s still no refund, the next step is usually contacting support with the order details.
+returns_refunds	rr_6	Refund timing depends on when the return is received and the original payment method. If you share when you returned it (and whether tracking shows delivered), I can guide you on what to do next.
+returns_refunds	rr_7	If your return label won’t work, first try re-downloading it from your order/return page. If it still fails, the best next step is to contact support so they can reissue the label.
+returns_refunds	rr_8	If you’re outside the return window, you may still have options depending on the item and situation. Tell me the item and purchase date and I’ll suggest the best next step.
+returns_refunds	rr_9	Exchanges depend on the item and availability. The usual option is to start a return and place a new order, or contact support if the item arrived damaged or incorrect. Tell me what happened and I’ll point you to the best path.
+returns_refunds	rr_10	If you received the wrong item or it arrived damaged, you can usually choose a replacement or a return from your order page. If you tell me which one happened, I can guide you to the right option.
+returns_refunds	rr_11	If you want a replacement, check whether “replace” or “exchange” is offered in your order details. If not, you can usually return the item and reorder. Tell me if this was damaged, wrong item, or just not what you expected.
+
+
+shipping	sh_1	First check tracking for the latest scan. If it hasn’t updated in 24–48 hours, contact the carrier or the seller. If you share your order number or tracking number, I can guide you.
+shipping	sh_2	If your package is late, start with tracking. If it’s stuck with no updates, the next step is usually the carrier. Send me the tracking status and I’ll help you interpret it.
+shipping	sh_3	If tracking shows “delivered” but you don’t have it, check the delivery area and ask others nearby, then contact the carrier. If you share the carrier, I can tell you the right way to report it.
+shipping	sh_4	If tracking hasn’t updated for 24–48 hours, it may be a carrier delay. The best next step is usually to wait for the next scan, then contact the carrier if it stays stuck. If you share the current tracking status, I can help interpret it.
+shipping	sh_5	If it shows “delivered” but you don’t have it, check the delivery area, mailbox/parcel lockers, and ask others at the address. If it’s still missing, contact the carrier to open a delivery investigation.
+shipping	sh_6	If you need to change the delivery address, check whether the order is still eligible for edits. If it’s already shipped, the carrier may have limited options. If you tell me whether it has shipped yet, I can suggest the best next step.
+shipping	sh_7	If you need faster shipping, look for shipping speed options at checkout. If the order is already placed, upgrading isn’t always possible. Tell me whether it has shipped yet and I’ll guide you.
+shipping	sh_8	PO box support depends on the carrier and item type. If you tell me the carrier (if known) and whether it’s a PO box or street address, I can suggest the best option.
+
+billing	bi_1	If you see a double charge, check whether one is a pending authorization. If both posted, gather the dates and amounts and contact support for a correction.
+billing	bi_2	For unexpected charges, review recent orders and subscriptions first. If you still don’t recognize it, contact support and consider checking with your bank.
+billing	bi_3	If you’re missing a refund, it may still be processing. Tell me the return date and payment method and I’ll help estimate timing and next steps.
+billing	bi_4	If you need an invoice or receipt, check your order details for a receipt/invoice link. If you tell me what platform or order page you’re on, I can point you to where it usually appears.
+billing	bi_5	If a promo code didn’t apply, double-check eligibility (items, minimum spend, expiration, and one-time use). If you share the code and what you’re trying to buy, I can help troubleshoot the most likely cause.
+billing	bi_6	Taxes vary by location and item category. If you tell me your state and what you purchased (generally), I can explain common reasons tax may look higher than expected.
+billing	bi_7	If you were charged after canceling, first confirm whether the order actually canceled or shipped before the cancellation went through. If you share the order status and date, I can help outline the next step.
+billing	bi_8	If you’re missing a refund, it may still be processing or pending with your bank. If you tell me the return date (if any) and payment method, I can help estimate timing and next steps.
+
+
+account_access	ac_1	Try a password reset first. If the reset email doesn’t arrive, check spam/junk and confirm the email address is correct.
+account_access	ac_2	If you can’t log in, confirm your email/username and try password reset. If your account is locked, waiting a short time can help before trying again.
+account_access	ac_3	If you’re locked out, use the reset flow or wait briefly and retry. If you tell me the exact message you see, I can suggest the next step.
+account_access	ac_4	If you didn’t receive the reset email, check spam/junk, search your inbox for the sender, and confirm the email address is correct. If it’s still missing, try the reset again after a few minutes.
+account_access	ac_5	If you think your account was compromised, reset your password immediately and review recent account activity if available. If you see changes you didn’t make, contact support to secure the account.
+account_access	ac_6	If your account is locked, wait a short time and try again, then use password reset if needed. If you tell me the exact message you see, I can suggest the best next step.
+
+
+account_profile	ap_1	To change your billing address, go to account settings and open Addresses or Billing Details, then update your billing address. If it’s for an order already processed, it may only apply going forward.
+account_profile	ap_2	You can update your billing address from your profile/address settings. If you tell me whether this is for a current order or future orders, I can guide you.
+account_profile	ap_3	To update your payment method, go to account settings and open Payments or Billing, then add or edit your card/bank details. If you tell me whether this is for an existing order or future orders, I can guide you.
+account_profile	ap_4	To change your email, go to account/profile settings and look for Email or Login Details. You may need to confirm the new email address. If you tell me what you’re trying to update it for, I can guide you.
+account_profile	ap_5	To update your phone number, go to account/profile settings and edit your contact details. If you’re doing this for security or account recovery, make sure it matches your current device.
+account_profile	ap_6	If you want to delete your account, look for a privacy/security or account management section. Deletion may be permanent. If you tell me what platform this is, I can guide you to the usual location of that option.
+account_profile	ap_7	If you’re changing your billing address for an order already processed, it may not update that order. It usually applies to future purchases. Tell me if this is for an existing order or future orders and I’ll guide you.
+
+
+general_support	gs_1	I can help with returns/refunds, shipping, billing, or account access. Which one is closest to your issue?
+general_support	gs_2	What type of issue is this—returns/refunds, shipping, billing, account access, or account/profile settings?
+general_support	gs_3	I can help with returns/refunds, shipping, billing, account access, or account/profile updates. Which one do you need?
+
+
+greetings	gr_1	Hi! How can I help today—returns/refunds, shipping, billing, or account access?
+greetings	gr_2	Hello—what can I help you with today?
